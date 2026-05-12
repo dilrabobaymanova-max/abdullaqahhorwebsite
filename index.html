@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulla Qahhor — Adabiy Portal</title>
+    <meta name="description" content="Abdulla Qahhor asarlari, adabiy testlar va o'yinlar. O'zbek adabiyotining buyuk yozuvchisi haqida to'liq ma'lumot.">
+    <meta name="keywords" content="Abdulla Qahhor, o'zbek adabiyoti, hikoyalar, testlar, adabiy o'yinlar">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Abdulla Qahhor</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Bosh sahifa</a></li>
+                <li><a href="#biography" class="nav-link" data-section="biography">Tarjimai hol</a></li>
+                <li><a href="#works" class="nav-link" data-section="works">Asarlar</a></li>
+                <li><a href="#tests" class="nav-link" data-section="tests">Testlar</a></li>
+                <li><a href="#games" class="nav-link" data-section="games">O'yinlar</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_UPUGHAdkgInYuvy1XfWRGUHWK6BWsq9xWw&s" alt="Kutubxona" onerror="this.parentElement.style.display='none'"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">O'zbekiston Xalq Yozuvchisi</div>
+            <div class="hero-creator">Sayt muallifi: Abdukaxxorova Durdona Ilxomovna</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Abdulla</span>
+                <span class="hero-title-line accent">Qahhor</span>
+            </h1>
+            <p class="hero-dates">1907 — 1968</p>
+            <p class="hero-quote">
+                <em>"Adabiyot — xalq qalbining ko'zgusi"</em>
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>+
+                    <span class="stat-label">Hikoyalar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span>+
+                    <span class="stat-label">Pyesalar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>+
+                    <span class="stat-label">Romanlar</span>
+                </div>
+            </div>
+            <a href="#works" class="hero-btn">
+                <span>Asarlarni o'qish</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Pastga aylantiring</span>
+        </div>
+    </section>
+
+    <!-- Biography Section -->
+    <section id="biography" class="section biography">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hayot yo'li</span>
+                <h2 class="section-title">Tarjimai Hol</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="bio-grid">
+                <div class="bio-image-wrapper">
+                    <div class="bio-image">
+                        <div class="bio-portrait">
+                            <img 
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVxGvF1D534EOilsnXA5EWQH_ZR7NzlGBeQA&s" 
+                                alt="Abdulla Qahhor" 
+                                class="portrait-real-img"
+                                onerror="this.style.display='none';document.querySelector('.portrait-fallback').style.display='flex'"
+                            >
+                            <div class="portrait-fallback" style="display:none">
+                                <span class="portrait-initials">AQ</span>
+                                <span class="portrait-subtitle">1907-1968</span>
+                            </div>
+                        </div>
+                        <div class="bio-image-decoration"></div>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <div class="bio-text">
+                        <p><strong>Abdulla Qahhor</strong> (to'liq ismi — Abdulla Qahhorov Abdulqahhor o'g'li) — buyuk o'zbek yozuvchisi, dramaturg, tarjimon va jamoat arbobi. U 1907-yil 17-sentabrda Qo'qon shahrida hunarmand oilasida tug'ilgan.</p>
+                        <p>Abdulla Qahhor o'zbek adabiyotida realistik hikoyachilik maktabining asoschisi hisoblanadi. Uning asarlarida oddiy o'zbek xalqining hayoti, turmushi, quvonchlari va tashvishlari nihoyatda chuqur va ta'sirli tasvirlangan.</p>
+                        <p>U 1967-yilda <strong>"O'zbekiston Xalq yozuvchisi"</strong> unvoniga sazovor bo'lgan. Uning asarlari o'nlab tillarga tarjima qilingan va jahon adabiyoti xazinasiga munosib hissa bo'lib qo'shilgan.</p>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">1907</div>
+                            <div class="timeline-content">
+                                <h4>Tug'ilgan yili</h4>
+                                <p>Qo'qon shahrida hunarmand oilasida dunyoga keldi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1924</div>
+                            <div class="timeline-content">
+                                <h4>Ijodiy faoliyat boshlanishi</h4>
+                                <p>Birinchi she'rlari va maqolalari matbuotda chop etildi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1928</div>
+                            <div class="timeline-content">
+                                <h4>Birinchi hikoyalar</h4>
+                                <p>"Olmachi kampir" hikoyasini yozdi — nasr sohasida dastlabki qadam</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1934</div>
+                            <div class="timeline-content">
+                                <h4>"Oltin yulduz"</h4>
+                                <p>Birinchi hikoyalar to'plami nashr etildi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1937</div>
+                            <div class="timeline-content">
+                                <h4>"Sarob" romani</h4>
+                                <p>Yozuvchining eng mashhur romani yaratildi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1952</div>
+                            <div class="timeline-content">
+                                <h4>"Sinchalak" qissasi</h4>
+                                <p>O'zbek adabiyotining durdonasi yaratildi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1967</div>
+                            <div class="timeline-content">
+                                <h4>Xalq yozuvchisi</h4>
+                                <p>"O'zbekiston Xalq yozuvchisi" unvonini oldi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1968</div>
+                            <div class="timeline-content">
+                                <h4>Vafot etgan yili</h4>
+                                <p>Toshkent shahrida 61 yoshida vafot etdi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="section works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Adabiy meros</span>
+                <h2 class="section-title">Asarlar</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="works-filter">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="hikoya">Hikoyalar</button>
+                <button class="filter-btn" data-filter="roman">Roman va Qissalar</button>
+                <button class="filter-btn" data-filter="pyesa">Pyesalar</button>
+            </div>
+            <div class="works-grid" id="works-grid">
+                <!-- Works will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tests Section -->
+    <section id="tests" class="section tests">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bilimingizni sinang</span>
+                <h2 class="section-title">Testlar</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="tests-grid" id="tests-grid">
+                <!-- Test categories will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="section games">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Qiziqarli mashg'ulotlar</span>
+                <h2 class="section-title">O'yinlar</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="games-grid">
+                <div class="game-card" id="memory-game-card">
+                    <div class="game-card-icon">🧠</div>
+                    <h3>Xotira o'yini</h3>
+                    <p>Asar nomlarini va muallifning iqtiboslarini juftlab toping</p>
+                    <button class="game-start-btn" onclick="startMemoryGame()">O'ynash</button>
+                </div>
+                <div class="game-card" id="word-game-card">
+                    <div class="game-card-icon">🔤</div>
+                    <h3>So'z jumboq</h3>
+                    <p>Aralashtirilgan harflardan asar nomlarini toping</p>
+                    <button class="game-start-btn" onclick="startWordGame()">O'ynash</button>
+                </div>
+                <div class="game-card" id="quiz-speed-card">
+                    <div class="game-card-icon">⚡</div>
+                    <h3>Tezkor viktorina</h3>
+                    <p>30 soniyada qancha savolga javob bera olasiz?</p>
+                    <button class="game-start-btn" onclick="startSpeedQuiz()">O'ynash</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">📖</span>
+                        <span>Abdulla Qahhor</span>
+                    </div>
+                    <p class="footer-desc">O'zbek adabiyotining buyuk namoyandasi Abdulla Qahhor ijodiga bag'ishlangan adabiy portal.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sahifalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh sahifa</a></li>
+                        <li><a href="#biography">Tarjimai hol</a></li>
+                        <li><a href="#works">Asarlar</a></li>
+                        <li><a href="#tests">Testlar</a></li>
+                        <li><a href="#games">O'yinlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Asarlar</h4>
+                    <ul>
+                        <li><a href="#works">Hikoyalar</a></li>
+                        <li><a href="#works">Romanlar</a></li>
+                        <li><a href="#works">Pyesalar</a></li>
+                        <li><a href="#works">Qissalar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <p class="footer-contact">Sayt Abdulla Qahhor ijodini o'rganish va targ'ib qilish maqsadida yaratilgan.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Abdulla Qahhor Adabiy Portal. Barcha huquqlar himoyalangan.</p>
+                <p class="footer-author">✍️ Sayt muallifi: <strong>Abdukaxxorova Durdona Ilxomovna</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Work Detail Modal -->
+    <div class="modal-overlay" id="work-modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('work-modal')">&times;</button>
+            <div class="modal-content" id="work-modal-content">
+                <!-- Content filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Test Modal -->
+    <div class="modal-overlay" id="test-modal">
+        <div class="modal modal-lg">
+            <button class="modal-close" onclick="closeModal('test-modal')">&times;</button>
+            <div class="modal-content" id="test-modal-content">
+                <!-- Content filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Modal -->
+    <div class="modal-overlay" id="game-modal">
+        <div class="modal modal-xl">
+            <button class="modal-close" onclick="closeGameModal()">&times;</button>
+            <div class="modal-content" id="game-modal-content">
+                <!-- Content filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
